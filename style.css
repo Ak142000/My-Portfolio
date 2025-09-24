@@ -131,7 +131,7 @@ section h2 {
 
 /* ==============================
 
-/* Skills & Projects */
+/* Container for skills and projects */
 .skills, .projects {
   display: flex;
   flex-wrap: wrap;
@@ -139,34 +139,71 @@ section h2 {
   justify-content: center;
 }
 
+/* Card styles */
 .skill-card, .project-card {
   background: var(--bg2);
   border: 2px solid var(--main);
   border-radius: 1rem;
   padding: 1.5rem;
   text-align: center;
-  width: 200px;
+  width: 200px; /* default width for desktop */
   transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
   opacity: 0;
   transform: translateY(30px);
   overflow: hidden;
 }
 
+/* Hover effect */
 .skill-card:hover, .project-card:hover {
   transform: translateY(-10px) scale(1.05);
   border-color: var(--main);
   box-shadow: 0 0 25px var(--main), 0 0 50px #ff0080, 0 0 70px #00c6ff;
 }
 
+/* Content stays above glow */
 .skill-card *, .project-card * {
-  position: relative; /* content stays above border glow */
+  position: relative;
   z-index: 1;
-  color: #fff; /* text stays readable */
+  color: #fff;
+  word-wrap: break-word;
 }
 
-.project-card-content {
-  word-wrap: break-word; /* prevent text overflow */
+/* Button inside project or skill card */
+.project-card a.btn, .skill-card a.btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  border-radius: 0.5rem;
+  background: var(--main);
+  color: #fff;
+  text-decoration: none;
+  transition: background 0.3s ease;
 }
+
+.project-card a.btn:hover, .skill-card a.btn:hover {
+  background: #ff0080;
+}
+
+/* ===== Mobile adjustments ===== */
+@media (max-width: 768px) {
+  .skill-card, .project-card {
+    width: 45%;          /* two cards per row on tablets */
+  }
+}
+
+@media (max-width: 480px) {
+  .skill-card, .project-card {
+    width: 90%;          /* single card per row on mobile */
+    padding: 1rem;
+  }
+
+  .project-card a.btn, .skill-card a.btn {
+    width: 100%;         /* button full width */
+    text-align: center;
+  }
+}
+
 
 
 /* ==============================
