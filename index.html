@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ajith Kumar - Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@2/dist/email.min.js"></script>
+  <script>
+    (function(){ emailjs.init("_xJibyEHC5VjJwNrX"); })();
+  </script>
+</head>
+<body>
+
+  <!-- Background Canvas -->
+  <canvas id="bg-canvas" style="position:fixed;top:0;left:0;z-index:-1;"></canvas>
+
+  <!-- Header -->
+  <header class="header">
+    <a href="#" class="logo">Ajith Kumar</a>
+    <nav class="navbar">
+      <a href="#home" class="active">Home</a>
+      <a href="#skills">Skills</a>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#fun">Fun</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <i class="fa-solid fa-bars" id="menu-icon"></i>
+  </header>
+
+  <!-- Home Section -->
+ <section class="home" id="home">
+  <div class="home-img">
+    <img src="images/ak.jpg" alt="Ajith Kumar">
+    <div class="glow-ring"></div>
+  </div>
+  <div class="home-content">
+    <h1>Hi, I'm <span>Ajith Kumar</span></h1>
+    <h3 class="typing">Frontend Developer</h3>
+    <p>
+      I specialize in creating modern, responsive, and interactive websites and web applications.
+      With expertise in <strong>HTML, CSS, Tailwind, JavaScript, React, Vite, Node.js</strong>, 
+      and <strong>Core Java</strong>, I deliver clean, efficient code and intuitive user experiences.
+    </p>
+    <p>
+      Passionate about turning ideas into reality, I focus on building scalable solutions 
+      that look great on all devices. Whether it's a simple landing page or a complex 
+      web application, I strive for perfection in design, performance, and functionality.
+    </p>
+
+    <div class="home-buttons">
+      <a href="#contact" class="btn">Hire Me</a>
+      <a href="#" class="btn"><i class="fa-solid fa-download"></i> Download CV</a>
+    </div>
+
+    <!-- Social Media Icons -->
+    <div class="home-social">
+      <a href="https://github.com/ak142000" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/ajith-kumar" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>My <span>Skills</span></h2>
+    <div class="skills">
+      <div class="skill-card"><h4>Frontend</h4><p>HTML, CSS, JavaScript, React, Tailwind</p></div>
+      <div class="skill-card"><h4>Backend</h4><p>Node.js, Core Java</p></div>
+      <div class="skill-card"><h4>Tools</h4><p>Git, GitHub, Postman, Vercel, Netlify</p></div>
+      <div class="skill-card"><h4>Design</h4><p>Photoshop, Figma, UI/UX</p></div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services">
+    <h2>My <span>Services</span></h2>
+    <div class="services-container">
+      <div class="services-card">
+        <img src="./images/OIP.png" alt="Frontend Dev" class="static-img">
+        <video class="hover-video" autoplay muted loop>
+          <source src="./videos/frontend-development-animation-gif-download-4386216.mp4" type="video/mp4">
+        </video>
+        <div class="overlay">
+          <h3>Frontend Development</h3>
+          <p>Responsive websites and web apps using modern frameworks.</p>
+        </div>
+      </div>
+      <div class="services-card">
+        <img src="/images/web-design.jpg" alt="Web Design" class="static-img">
+        <video class="hover-video" autoplay muted loop>
+          <source src="./videos/48420-453832153_tiny.mp4" type="video/mp4">
+        </video>
+        <div class="overlay">
+          <h3>UI/UX Design</h3>
+          <p>Creative and clean design solutions for your project.</p>
+        </div>
+      </div>
+      <div class="services-card">
+        <img src="./images/jpeg-open-in-photoshop.jpg" alt="Photoshop" class="static-img">
+        <video class="hover-video" autoplay muted loop>
+          <source src="./videos/download.png" type="video/mp4">
+        </video>
+        <div class="overlay">
+          <h3>Photoshop Editing</h3>
+          <p>Professional image editing, retouching, and visual content.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>My <span>Projects</span></h2>
+    <div class="projects">
+      <div class="project-card"><h3>E-Learning Website</h3><p>Interactive platform for students with responsive UI.</p><a href="https://ak142000.github.io/E-learning-website/" class="btn">View Project</a></div>
+      <div class="project-card"><h3>Weather App</h3><p>Real-time weather app with API integration.</p><a href="https://ak142000.github.io/weather-app/" class="btn">View Project</a></div>
+      <div class="project-card"><h3>Chat AI App</h3><p>Simulates AI conversations in a clean interface.</p><a href="https://chat-ai-app-bc62.vercel.app" class="btn">View Progress</a></div>
+    </div>
+  </section>
+
+  <!-- Fun Section -->
+<section id="fun">
+  <h2>Fun <span>Game</span></h2>
+  <div class="fun-container">
+    <p>Click the button as many times as you can in <span id="timer">10</span> seconds!</p>
+    <button id="click-game-btn" class="btn">Click Me!</button>
+    <p id="click-score">Score: 0</p>
+    <button id="reset-btn" class="btn" style="display:none; margin-top:1rem;">Restart Game</button>
+  </div>
+</section>
+
+
+ <!-- Resume Section -->
+<section id="resume">
+  <h2>My <span>Resume</span></h2>
+  <div class="resume-container">
+
+    <div class="resume-item">
+      <h3>Frontend Developer</h3>
+      <p>“Certified Java Full Stack Development Course” ✅</p>
+      <p>Developing responsive web apps using modern frontend technologies.</p>
+      <div class="resume-skills">
+        <div class="skill">
+          <p>HTML <span class="percent">0%</span></p>
+          <div class="progress-bar"><div data-width="95%"></div></div>
+        </div>
+        <div class="skill">
+          <p>CSS <span class="percent">0%</span></p>
+          <div class="progress-bar"><div data-width="90%"></div></div>
+        </div>
+        <div class="skill">
+          <p>Tailwind <span class="percent">0%</span></p>
+          <div class="progress-bar"><div data-width="85%"></div></div>
+        </div>
+        <div class="skill">
+          <p>JavaScript <span class="percent">0%</span></p>
+          <div class="progress-bar"><div data-width="90%"></div></div>
+        </div>
+        <div class="skill">
+          <p>React <span class="percent">0%</span></p>
+          <div class="progress-bar"><div data-width="85%"></div></div>
+        </div>
+        <div class="skill">
+          <p>Vite <span class="percent">0%</span></p>
+          <div class="progress-bar"><div data-width="80%"></div></div>
+        </div>
+        <div class="skill">
+          <p>Core Java <span class="percent">0%</span></p>
+          <div class="progress-bar"><div data-width="75%"></div></div>
+        </div>
+        <div class="skill">
+          <p>Node.js <span class="percent">0%</span></p>
+          <div class="progress-bar"><div data-width="80%"></div></div>
+        </div>
+      </div>
+      <a href="resume.pdf" download class="btn"><i class="fa-solid fa-download"></i> Download Resume</a>
+    </div>
+
+  </div>
+</section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact <span>Me</span></h2>
+    <div class="contact-container">
+      <div class="contact-info">
+        <p><i class="fa-solid fa-phone"></i> +91 93614 13108</p>
+        <p><i class="fa-solid fa-envelope"></i> ajithk0213@gmail.com</p>
+        <p><i class="fa-solid fa-location-dot"></i> Chennai, India</p>
+      </div>
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Ajith Kumar. All Rights Reserved.</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="main.js"></script>
+</body>
+</html>
